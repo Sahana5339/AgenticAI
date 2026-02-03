@@ -1,0 +1,1 @@
+# Common ignores\n.DS_Store\nThumbs.db\n.vscode/\n__pycache__/\n*.pyc\n.env\nvenv/\nenv/\nnode_modules/
